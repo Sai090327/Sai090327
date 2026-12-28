@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="S Thejonanda Sai">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0E17" />
+      <stop offset="55%" stop-color="#0D1220" />
+      <stop offset="100%" stop-color="#090C14" />
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#FF6B2C" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#FF6B2C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="84%" cy="74%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9C63" />
+      <stop offset="60%" stop-color="#FF6B2C" />
+      <stop offset="100%" stop-color="#FF6B2C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="18" fill="url(#glowOrange)" />
+  <rect width="1200" height="260" rx="18" fill="url(#glowBlue)" />
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2" />
+
+  <text x="64" y="118" fill="#F4F7FC" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">S Thejonanda Sai</text>
+  <rect x="64" y="140" width="220" height="4" rx="2" fill="url(#accent)" />
+  <text x="64" y="182" fill="#9FB0CA" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="500">Building native AI agents, Indic voice interfaces &amp; Linux desktop tools.</text>
+  <text x="64" y="216" fill="#6F82A1" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">@Sai090327  ·  India  ·  Sarvam AI Year-End Hackathon 2026</text>
+</svg>
