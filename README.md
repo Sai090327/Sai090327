@@ -44,4 +44,4 @@ Native Indian-language voice & screen desktop agent built for the **Sarvam AI Ye
 ### Connect
 
 - **GitHub:** [@Sai090327](https://github.com/Sai090327)
-- **Email:** [thejonandasai0902@gmail.com](mailto:thejonandasai0902@gmail.com)
+- **Email:** [thejonandasai0903@gmail.com](mailto:thejonandasai0902@gmail.com)
